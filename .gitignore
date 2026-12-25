@@ -1,0 +1,63 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+.streamlit/secrets.toml
+
+# Virtual environments
+/langgraph/
+/Agentic-Chatbot-using-LangGraph/langgraph1/
+/Agentic-Chatbot-using-LangGraph/notebooks/langgraph2/
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local SQLite databases & checkpointer artifacts
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+
+# Local vector stores / generated embeddings
+faiss_db/
+faiss_index/
+*.faiss
+*.pkl
+
+# Testing, linting & caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Logs & temp files
+*.log
+tmp/
+temp/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
